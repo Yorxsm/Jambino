@@ -30,13 +30,13 @@ const CasinoPromo = () => {
             <div className="flex items-center">
               <CalendarIcon className="h-5 w-5 text-red-500 mr-2" />
               <span className="text-lg font-bold">
-                Next Draw: {getNextSaturday()}
+                Next Draw: Jamboon
               </span>
             </div>
             <div className="flex items-center">
               <CoinsIcon className="h-5 w-5 text-yellow-500 mr-2" />
               <span className="text-lg font-bold">
-                Current Pot: 250,000 JAMBO
+                Current Pot: 000,000 JAMBO
               </span>
             </div>
           </div>

@@ -61,7 +61,7 @@ const Footer = () => {
             </h3>
             <ul className="mt-4 space-y-2">
               <li>
-                <a href="#" className="text-gray-300 hover:text-white">
+                <a href="https://x.com/jamboonnear" className="text-gray-300 hover:text-white">
                   Twitter
                 </a>
               </li>
@@ -71,7 +71,7 @@ const Footer = () => {
                 </a>
               </li>
               <li>
-                <a href="#" className="text-gray-300 hover:text-white">
+                <a href="https://t.me/jambo_NEAR" className="text-gray-300 hover:text-white">
                   Telegram
                 </a>
               </li>
@@ -83,7 +83,7 @@ const Footer = () => {
             <p className="text-gray-400 text-sm">Powered by NEAR Protocol</p>
           </div>
           <p className="mt-8 text-base text-gray-400 md:mt-0 md:order-1">
-            &copy; {new Date().getFullYear()} Jambo-1. All rights reserved.
+            &copy; {new Date().getFullYear()} Jambino. All rights reserved.
           </p>
         </div>
       </div>

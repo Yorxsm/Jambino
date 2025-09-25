@@ -17,8 +17,8 @@ const Dashboard = () => {
             <p className="mt-2 text-gray-500">
               Connect your NEAR wallet to access your J-1 dashboard
             </p>
-            <button onClick={() => setConnected(true)} className="mt-6 inline-flex items-center px-4 py-2 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-red-600 hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-red-500">
-              Connect Wallet
+            <button onClick={() => setConnected(false)} className="mt-6 inline-flex items-center px-4 py-2 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-red-600 hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-red-500">
+              Coming Soon
             </button>
           </div> : <>
             <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">

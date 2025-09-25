@@ -2,33 +2,32 @@ import React from 'react';
 import { CalendarIcon, MapPinIcon } from 'lucide-react';
 const races = [{
   id: 1,
-  name: 'Monaco Grand Prix',
-  date: 'May 15, 2023',
-  location: 'Monte Carlo',
+  name: 'Reveal Soon',
+  date: '-----',
+  location: '-----',
   status: 'upcoming'
 }, {
   id: 2,
-  name: 'British Grand Prix',
-  date: 'June 2, 2023',
-  location: 'Silverstone',
+  name: 'Reveal Soon',
+  date: '-----',
+  location: '-----',
   status: 'upcoming'
 }, {
   id: 3,
-  name: 'Italian Grand Prix',
-  date: 'June 18, 2023',
-  location: 'Monza',
+  name: 'Reveal Soon',
+  date: '-----',
+  location: '-----',
   status: 'upcoming'
 }, {
-  id: 4,
-  name: 'Singapore Grand Prix',
-  date: 'July 5, 2023',
-  location: 'Marina Bay',
+  name: 'Reveal Soon',
+  date: '-----',
+  location: '-----',
   status: 'upcoming'
 }, {
   id: 5,
-  name: 'Abu Dhabi Grand Prix',
-  date: 'July 22, 2023',
-  location: 'Yas Marina',
+  name: 'Reveal Soon',
+  date: '-----',
+  location: '-----',
   status: 'upcoming'
 }];
 const RaceSchedule = () => {

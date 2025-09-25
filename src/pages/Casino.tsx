@@ -45,18 +45,19 @@ const Casino = () => {
                 <div className="mt-2 flex items-center">
                   <CoinsIcon className="h-5 w-5 sm:h-6 sm:w-6 text-yellow-400 mr-2" />
                   <span className="text-2xl sm:text-3xl font-extrabold">
-                    250,000 JAMBO
+                    000,000 JAMBO
                   </span>
                 </div>
               </div>
               <div>
                 <div className="text-white flex items-center">
                   <CalendarIcon className="h-5 w-5 mr-2" />
-                  <span>Draw Date: {getNextSaturday()}</span>
+                  {/* <span>Draw Date: {getNextSaturday()}</span> */}
+                  <span>Draw Date: Jamboon</span>
                 </div>
                 <div className="text-white mt-2 flex items-center">
                   <UsersIcon className="h-5 w-5 mr-2" />
-                  <span>Participants: 25</span>
+                  <span>Participants: Jamboon</span>
                 </div>
               </div>
             </div>
@@ -134,12 +135,12 @@ const Casino = () => {
                     <span>{(10000 * ticketCount).toLocaleString()} JAMBO</span>
                   </div>
                 </div>
-                <button onClick={handlePurchase} className="w-full bg-red-600 text-white py-3 px-4 rounded-md hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2">
+                <button className="w-full bg-red-600 text-white py-3 px-4 rounded-md hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2">
                   Purchase Tickets
                 </button>
               </div>}
           </div>
-          <div className="bg-gray-50 px-4 py-4 sm:px-6 border-t border-gray-200">
+          {/* <div className="bg-gray-50 px-4 py-4 sm:px-6 border-t border-gray-200">
             <h3 className="text-sm font-medium text-gray-500">
               Previous Winners
             </h3>
@@ -166,7 +167,7 @@ const Casino = () => {
                 <div className="text-gray-700">240,000 JAMBO</div>
               </li>
             </ul>
-          </div>
+          </div> */}
         </div>
       </div>
     </div>;

@@ -33,7 +33,7 @@ const Header = () => {
           <div className="hidden md:block">
             <button className="bg-red-600 text-white px-4 py-2 rounded-md flex items-center font-bold hover:bg-red-700 transition">
               <WalletIcon className="mr-2 h-5 w-5" />
-              Connect Wallet
+              Coming Soon
             </button>
           </div>
           <div className="md:hidden">
